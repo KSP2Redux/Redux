@@ -1,14 +1,29 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "channel": "stable",
-  "generatedAt": "2026-08-04T12:00:00Z",
+  "generatedAt": "2026-08-14T15:01:43.3801621Z",
   "patches": [
     {
       "version": "0.2.8.5.103184",
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.5.103184/Ksp2Redux-prerelease-ffc94930.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "835410160C5FB63CFF79815D12F0F43458E7ED60A0DCFB1805BA1DB89E3C6AA1",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.5.103184/base/f181d74af1d15bee99fb40d359cbae4d8a90180fe9f01660ad4f1185486c3864/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.5.103184/patch-f181d74af1d15bee99fb40d359cbae4d8a90180fe9f01660ad4f1185486c3864-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 27596787,
+          "checksum_sha256": "E8BFF31853C96FCB65A290847D430F0E27A5EFF320C82A9F529744F5963484BD",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.5.103184/base/f181d74af1d15bee99fb40d359cbae4d8a90180fe9f01660ad4f1185486c3864/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.5.103184/patch-f181d74af1d15bee99fb40d359cbae4d8a90180fe9f01660ad4f1185486c3864-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "F181D74AF1D15BEE99FB40D359CBAE4D8A90180FE9F01660AD4F1185486C3864",
       "size": 530913267,
       "releasedAt": "2026-06-30T19:31:18.50008Z"
@@ -18,7 +33,15 @@
       "requires": {
         "version": "0.2.8.4.103173"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.5.103184/Ksp2Redux-delta-beta-prerelease-ffc94930.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 329704,
+          "checksum_sha256": "9A8DA76B8BF9F58DA197C0B9B28D419C2242BCB4669BCDBBAD43B989FC205865",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.5.103184/0.2.8.4.103173/9a8da76b8bf9f58da197c0b9b28d419c2242bcb4669bcdbbad43b989fc205865/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.5.103184/patch-9a8da76b8bf9f58da197c0b9b28d419c2242bcb4669bcdbbad43b989fc205865-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "9A8DA76B8BF9F58DA197C0B9B28D419C2242BCB4669BCDBBAD43B989FC205865",
       "size": 329704,
       "releasedAt": "2026-06-30T19:31:44.3550958Z"
@@ -28,7 +51,22 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.4.103173/Ksp2Redux-prerelease-fdbebb6f.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "4A7F6AE3B5504F962A4263340CAA7B23905752EDEC1BB623FE73B113E8C39A88",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.4.103173/base/43249dbaa336f2b1cf32a55c86a619af2cd5cf6a74c27ad13c4b1af634fff0a2/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.4.103173/patch-43249dbaa336f2b1cf32a55c86a619af2cd5cf6a74c27ad13c4b1af634fff0a2-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 27603779,
+          "checksum_sha256": "D8843D7EE419EBCAEE321EF75D327BE6851B388F565DB67C163805C6E139EACB",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.4.103173/base/43249dbaa336f2b1cf32a55c86a619af2cd5cf6a74c27ad13c4b1af634fff0a2/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.4.103173/patch-43249dbaa336f2b1cf32a55c86a619af2cd5cf6a74c27ad13c4b1af634fff0a2-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "43249DBAA336F2B1CF32A55C86A619AF2CD5CF6A74C27AD13C4B1AF634FFF0A2",
       "size": 530920259,
       "releasedAt": "2026-06-30T05:49:12.5592897Z"
@@ -38,7 +76,15 @@
       "requires": {
         "version": "0.2.8.3.102827"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.4.103173/Ksp2Redux-delta-beta-prerelease-fdbebb6f.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 43621644,
+          "checksum_sha256": "5DF0CFD9BD45B6C5963CFC58415275B56F4012E35ABD0C7ED8AED28AAC84F909",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.4.103173/0.2.8.3.102827/5df0cfd9bd45b6c5963cfc58415275b56f4012e35abd0c7ed8aed28aac84f909/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.4.103173/patch-5df0cfd9bd45b6c5963cfc58415275b56f4012e35abd0c7ed8aed28aac84f909-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "5DF0CFD9BD45B6C5963CFC58415275B56F4012E35ABD0C7ED8AED28AAC84F909",
       "size": 43621644,
       "releasedAt": "2026-06-30T05:49:36.740802Z"
@@ -48,7 +94,22 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.3.102827/Ksp2Redux-prerelease-c5a8b285.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "1D83A6E99822EEA5FE8E4DCA1EC517321DD7DF084A105B32B6D9DA4B4C961B2D",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.3.102827/base/7d3e29b378646b5bb20a28394d34dca1a88bcd9abd05affd3225bf3958e6bf80/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.3.102827/patch-7d3e29b378646b5bb20a28394d34dca1a88bcd9abd05affd3225bf3958e6bf80-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 24137833,
+          "checksum_sha256": "6E3E54C7812D02DACD448363F0AA87AF8B27B353A585463CC13D48DD5E8286F1",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.3.102827/base/7d3e29b378646b5bb20a28394d34dca1a88bcd9abd05affd3225bf3958e6bf80/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.3.102827/patch-7d3e29b378646b5bb20a28394d34dca1a88bcd9abd05affd3225bf3958e6bf80-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "7D3E29B378646B5BB20A28394D34DCA1A88BCD9ABD05AFFD3225BF3958E6BF80",
       "size": 527454313,
       "releasedAt": "2026-06-14T01:00:46.5178403Z"
@@ -58,7 +119,15 @@
       "requires": {
         "version": "0.2.3.0.102366"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.3.102827/Ksp2Redux-delta-beta-prerelease-c5a8b285.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 142663,
+          "checksum_sha256": "21ABF5A22B4D6B03B39EFA6D0D6BF2502C54A92D0D57F282D7EF1312FB361D1A",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.3.102827/0.2.3.0.102366/21abf5a22b4d6b03b39efa6d0d6bf2502c54a92d0d57f282d7ef1312fb361d1a/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.3.102827/patch-21abf5a22b4d6b03b39efa6d0d6bf2502c54a92d0d57f282d7ef1312fb361d1a-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "21ABF5A22B4D6B03B39EFA6D0D6BF2502C54A92D0D57F282D7EF1312FB361D1A",
       "size": 142663,
       "releasedAt": "2026-06-14T01:01:12.0811158Z"
@@ -68,7 +137,22 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.2.102366/Ksp2Redux-prerelease-91c2910a.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "DD1B0C1FBDB65D0773E6A1D749B82DFEB23D6D03933C5060C448BAB574024E52",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.2.102366/base/df442e32ff47ef977c87a71a5777edf9e68ddb077abb7482e160a89222d0738c/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.2.102366/patch-df442e32ff47ef977c87a71a5777edf9e68ddb077abb7482e160a89222d0738c-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 24137765,
+          "checksum_sha256": "8489E60D2CA4454D7E1536435447590BD30910ECA48DC9436B93FFFA4F999894",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.2.102366/base/df442e32ff47ef977c87a71a5777edf9e68ddb077abb7482e160a89222d0738c/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.2.102366/patch-df442e32ff47ef977c87a71a5777edf9e68ddb077abb7482e160a89222d0738c-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "DF442E32FF47EF977C87A71A5777EDF9E68DDB077ABB7482E160A89222D0738C",
       "size": 527454245,
       "releasedAt": "2026-05-19T22:53:09.7101636Z"
@@ -78,7 +162,15 @@
       "requires": {
         "version": "0.2.8.1.102312"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.2.102366/Ksp2Redux-delta-beta-prerelease-91c2910a.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 160791102,
+          "checksum_sha256": "107B328BA957C4559F854631D198A89BECF0A1ABB6087B5D4071F6E7CC9473E2",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.2.102366/0.2.8.1.102312/107b328ba957c4559f854631d198a89becf0a1abb6087b5d4071f6e7cc9473e2/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.2.102366/patch-107b328ba957c4559f854631d198a89becf0a1abb6087b5d4071f6e7cc9473e2-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "107B328BA957C4559F854631D198A89BECF0A1ABB6087B5D4071F6E7CC9473E2",
       "size": 160791102,
       "releasedAt": "2026-05-19T22:53:35.1104683Z"
@@ -88,7 +180,22 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.1.102312/Ksp2Redux-prerelease-a4980649.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "A12C16507DBCAC8199DB4F476A515CF5CC7ADCA40846A9924F85142014DD0452",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.1.102312/base/c2adc08da6e8329532824ce362d37a8c6773c53f636392b7f9eca9ae97c71cab/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.1.102312/patch-c2adc08da6e8329532824ce362d37a8c6773c53f636392b7f9eca9ae97c71cab-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 33341371,
+          "checksum_sha256": "45227C10D8D6A246578139D32BDCA828C2A67FCB0AD4DFB6CE39BE7A295CD9D9",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.1.102312/base/c2adc08da6e8329532824ce362d37a8c6773c53f636392b7f9eca9ae97c71cab/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.1.102312/patch-c2adc08da6e8329532824ce362d37a8c6773c53f636392b7f9eca9ae97c71cab-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "C2ADC08DA6E8329532824CE362D37A8C6773C53F636392B7F9ECA9AE97C71CAB",
       "size": 536657851,
       "releasedAt": "2026-05-17T02:44:25.9892112Z"
@@ -98,7 +205,15 @@
       "requires": {
         "version": "0.2.8.0.102311"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.1.102312/Ksp2Redux-delta-beta-prerelease-a4980649.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 10199836,
+          "checksum_sha256": "02CE42D2F016755AC925CC7C5C23E4ED9EB2F0964EDE66D7F8F61BB0D669971B",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.1.102312/0.2.8.0.102311/02ce42d2f016755ac925cc7c5c23e4ed9eb2f0964ede66d7f8f61bb0d669971b/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.1.102312/patch-02ce42d2f016755ac925cc7c5c23e4ed9eb2f0964ede66d7f8f61bb0d669971b-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "02CE42D2F016755AC925CC7C5C23E4ED9EB2F0964EDE66D7F8F61BB0D669971B",
       "size": 10199836,
       "releasedAt": "2026-05-17T02:44:57.4967738Z"
@@ -108,7 +223,22 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.0.102311/Ksp2Redux-prerelease-60c8c5ab.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 503316480,
+          "checksum_sha256": "9CD78AAC3C7AEDC9359959529450698FD5564C14646268079583A9F15D4EC5A2",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.0.102311/base/1a848027d536ae260b66e623157e075a12bd4fd79aa94fc80b4a3ffbb4a0b997/part-0001-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.0.102311/patch-1a848027d536ae260b66e623157e075a12bd4fd79aa94fc80b4a3ffbb4a0b997-part-0001-of-0002.bin"
+        },
+        {
+          "index": 1,
+          "size": 33342765,
+          "checksum_sha256": "FAEF9E499604E5DBF5A4F69CBBFF32433DB56A8A61D8462BDCBC1942FF33AA5B",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.0.102311/base/1a848027d536ae260b66e623157e075a12bd4fd79aa94fc80b4a3ffbb4a0b997/part-0002-of-0002.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.0.102311/patch-1a848027d536ae260b66e623157e075a12bd4fd79aa94fc80b4a3ffbb4a0b997-part-0002-of-0002.bin"
+        }
+      ],
       "checksum_sha256": "1A848027D536AE260B66E623157E075A12BD4FD79AA94FC80B4A3FFBB4A0B997",
       "size": 536659245,
       "releasedAt": "2026-05-17T01:49:52.0753858Z"
@@ -118,7 +248,15 @@
       "requires": {
         "version": "0.2.7.2.102001"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.0.102311/Ksp2Redux-delta-beta-prerelease-60c8c5ab.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 395835926,
+          "checksum_sha256": "318EA19A1FCEA12F806FE416F9EA68B37DA738C4758D8194A554B118A16525F1",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.8.0.102311/0.2.7.2.102001/318ea19a1fcea12f806fe416f9ea68b37da738c4758d8194a554b118a16525f1/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.8.0.102311/patch-318ea19a1fcea12f806fe416f9ea68b37da738c4758d8194a554b118a16525f1-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "318EA19A1FCEA12F806FE416F9EA68B37DA738C4758D8194A554B118A16525F1",
       "size": 395835926,
       "releasedAt": "2026-05-17T01:50:19.8036859Z"
@@ -128,7 +266,15 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.2.102001/Ksp2Redux-prerelease-77c7bce3.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 415904027,
+          "checksum_sha256": "F8477F3C5EEB5249E34FDD9C267A3001DB41AD004BA0AE29555F9E15FF28B82D",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.7.2.102001/base/f8477f3c5eeb5249e34fdd9c267a3001db41ad004ba0ae29555f9e15ff28b82d/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.2.102001/patch-f8477f3c5eeb5249e34fdd9c267a3001db41ad004ba0ae29555f9e15ff28b82d-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "F8477F3C5EEB5249E34FDD9C267A3001DB41AD004BA0AE29555F9E15FF28B82D",
       "size": 415904027,
       "releasedAt": "2026-04-27T23:09:00.8715155Z"
@@ -138,7 +284,15 @@
       "requires": {
         "version": "0.2.7.1.101965"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.2.102001/Ksp2Redux-delta-beta-prerelease-77c7bce3.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 23779023,
+          "checksum_sha256": "7313356B297CB98BA585006F6175F296B7E46A0CC7286C3E7DC03E023A717BC0",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.7.2.102001/0.2.7.1.101965/7313356b297cb98ba585006f6175f296b7e46a0cc7286c3e7dc03e023a717bc0/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.2.102001/patch-7313356b297cb98ba585006f6175f296b7e46a0cc7286c3e7dc03e023a717bc0-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "7313356B297CB98BA585006F6175F296B7E46A0CC7286C3E7DC03E023A717BC0",
       "size": 23779023,
       "releasedAt": "2026-04-27T23:09:24.3438341Z"
@@ -148,7 +302,15 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.1.101965/Ksp2Redux-prerelease-eb916c6f.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 415898344,
+          "checksum_sha256": "9619B5265DD149EA1BD5F9BE4AC1E4FF11EA0E24DAE73BE0CACB868710B37D06",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.7.1.101965/base/9619b5265dd149ea1bd5f9be4ac1e4ff11ea0e24dae73be0cacb868710b37d06/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.1.101965/patch-9619b5265dd149ea1bd5f9be4ac1e4ff11ea0e24dae73be0cacb868710b37d06-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "9619B5265DD149EA1BD5F9BE4AC1E4FF11EA0E24DAE73BE0CACB868710B37D06",
       "size": 415898344,
       "releasedAt": "2026-04-26T00:21:44.2245093Z"
@@ -158,7 +320,15 @@
       "requires": {
         "version": "0.2.7.0.101933"
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.1.101965/Ksp2Redux-delta-beta-prerelease-eb916c6f.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 14119517,
+          "checksum_sha256": "3778A05E7F393CAF85D259B473CAA40DAFB8E9F41E31D16EDD9583E9DD159B90",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.7.1.101965/0.2.7.0.101933/3778a05e7f393caf85d259b473caa40dafb8e9f41e31d16edd9583e9dd159b90/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.1.101965/patch-3778a05e7f393caf85d259b473caa40dafb8e9f41e31d16edd9583e9dd159b90-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "3778A05E7F393CAF85D259B473CAA40DAFB8E9F41E31D16EDD9583E9DD159B90",
       "size": 14119517,
       "releasedAt": "2026-04-26T00:22:05.1032435Z"
@@ -168,7 +338,15 @@
       "requires": {
         "version": null
       },
-      "url": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.0.101933/Ksp2Redux-develop-7b1b3356.patch",
+      "chunks": [
+        {
+          "index": 0,
+          "size": 415906097,
+          "checksum_sha256": "D18B34CA1CC920836304262AB15C00094572DBCDD000DCA4458BBC67B22489AA",
+          "r2": "https://download.ksp2redux.org/patches/stable/0.2.7.0.101933/base/d18b34ca1cc920836304262ab15c00094572dbcdd000dca4458bbc67b22489aa/part-0001-of-0001.bin",
+          "github": "https://github.com/KSP2Redux/Redux/releases/download/v0.2.7.0.101933/patch-d18b34ca1cc920836304262ab15c00094572dbcdd000dca4458bbc67b22489aa-part-0001-of-0001.bin"
+        }
+      ],
       "checksum_sha256": "D18B34CA1CC920836304262AB15C00094572DBCDD000DCA4458BBC67B22489AA",
       "size": 415906097,
       "releasedAt": "2026-04-25T01:51:23.9968616Z"
